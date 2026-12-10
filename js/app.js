@@ -930,7 +930,7 @@ preserveLanguageLinks();
 function preserveLanguageLinks() {
   try {
     const lang = (window.i18n && typeof window.i18n.getCurrentLanguage === 'function' ? window.i18n.getCurrentLanguage() : null) || new URLSearchParams(window.location.search).get('lang') || 'en';
-    document.querySelectorAll('.related-card, a[href^="/pomodoro-timer/"], a[href^="/detox-timer/"], a[href^="/future-self/"], a[href^="/life-in-numbers/"]').forEach(function(a) {
+    document.querySelectorAll('.related-card, a[href^="/stress-check/"], a[href^="/detox-timer/"], a[href^="/future-self/"], a[href^="/life-in-numbers/"]').forEach(function(a) {
       const href = a.getAttribute('href');
       if (!href || href.startsWith('/portal/')) return;
       const url = new URL(href, window.location.origin);
