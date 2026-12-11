@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dday-counter-v2';
+const CACHE_NAME = 'dday-counter-v3';
 const urlsToCache = [
   './',
   './index.html',
