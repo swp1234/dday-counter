@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dday-counter-v4-bridge225-pngld-viral1';
+const CACHE_NAME = 'dday-counter-v5-bridge225-pngld-viral1';
 const urlsToCache = [
   './',
   './index.html',

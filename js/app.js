@@ -272,7 +272,7 @@ class DdayApp {
     const container = document.getElementById('eventsContainer');
 
     if (this.events.length === 0) {
-      container.innerHTML = '<p class="empty-message">아직 등록된 이벤트가 없습니다.<br>새 이벤트를 추가해보세요!</p>';
+      container.innerHTML = `<p class="empty-message">${this.tr('events.empty', 'No events registered yet.<br>Add a new event to get started!')}</p>`;
       return;
     }
 
